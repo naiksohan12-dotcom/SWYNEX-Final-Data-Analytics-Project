@@ -59,10 +59,10 @@ so it should be excluded or treated carefully before any predictive modelling.
 Interactive dashboard with 4 KPIs, 5 charts and 4 slicers (gender, age group,
 family background, relationship status).
 
-![Overview](screenshots/dashboard_overview.png)
-![Filtered](screenshots/dashboard_filtered-1.png)
-![Filtered](screenshots/dashboard_filtered-2.png)
-![Filtered](screenshots/dashboard_filtered-3.png)
+![Overview](dashboard/dashboard_overview.png)
+![Filtered](dashboard/dashboard_filtered-1.png)
+![Filtered](dashboard/dashboard_filtered-2.png)
+![Filtered](dashboard/dashboard_filtered-3.png)
 
 ## 6. Key Business Insights
 1. **Isolation is a risk marker.** Single students and those without a friend
